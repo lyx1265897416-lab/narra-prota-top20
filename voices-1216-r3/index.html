@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narra · Prota 15 部角色音色试听 · 第三轮（12-16）</title>
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--tx:#e8e9ec;--mu:#9aa0ab;--acc:#e0a96d;--hi:#ff7a6b;--mid:#f0c060;--lo:#7d8594;--ok:#7cc49a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+header{padding:22px 20px 10px;max-width:1280px;margin:0 auto}h1{font-size:20px;margin:0 0 8px}
+.lead{background:#1d2129;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.lead b{color:var(--acc)}.mu{color:var(--mu)}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,17,21,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mu);text-decoration:none;margin-right:14px;font-size:13px}nav a:hover{color:var(--tx)}
+main{max-width:1280px;margin:0 auto;padding:0 20px 120px}
+section{margin-top:26px}h2{font-size:18px;margin:0 0 10px;padding-top:8px}h2 small{color:var(--mu);font-weight:400;margin-left:8px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(600px,1fr));gap:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card.changed{border-color:var(--acc)}
+.top{display:flex;gap:12px;align-items:flex-start}
+.av{width:56px;height:56px;border-radius:50%;object-fit:cover;background:#2a2f3a;flex:none}
+.av.ph{display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:12px}
+.nm{font-size:16px;font-weight:600}.nm small{color:var(--mu);font-weight:400;margin-left:6px}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:6px;border:1px solid var(--line);color:var(--mu);margin-left:6px;vertical-align:2px}
+.tag.l{color:var(--acc);border-color:var(--acc)}
+.role{color:var(--mu);font-size:13px;margin-top:2px}
+.line{font-size:12.5px;color:#c9ccd3;background:#12151b;border-radius:8px;padding:6px 9px;margin:8px 0 4px}
+.line div+div{margin-top:3px}.line i{color:var(--mu);font-style:normal}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.col h4{margin:2px 0 6px;font-size:13px;color:var(--mu);font-weight:500}
+.opt{border:1px solid var(--line);border-radius:9px;padding:7px 9px;margin-bottom:7px;cursor:pointer}
+.opt.sel{border-color:var(--acc);background:#211d17}
+.opt .h{display:flex;align-items:center;gap:6px}.opt input{accent-color:var(--acc);margin:0}
+.opt .vn{font-weight:600}.why{font-size:12.5px;color:#cfd6e4;margin-top:3px}.md{font-size:11px;border:1px solid var(--line);border-radius:5px;padding:0 5px;color:var(--mu)}.md.fish{color:#8fc7ff;border-color:#3d6a92}.cur{font-size:11px;color:#0f1115;background:var(--ok);border-radius:5px;padding:0 5px}
+.opt .d{color:var(--mu);font-size:12px;margin:2px 0 4px}
+.cl{font-size:11.5px;margin-top:2px}.cl.hi{color:var(--hi)}.cl.mid{color:var(--mid)}.cl.lo{color:var(--lo)}
+.fl{font-size:11.5px;color:var(--mid);margin-top:2px}
+audio{width:100%;height:32px}
+.opt.redo{border-style:dashed}.opt.redo .vn{color:var(--hi)}.opt.redo.sel{border-color:var(--hi);border-style:solid;background:#2a1716}
+.nt{width:100%;margin-top:6px;background:#0f1115;color:var(--tx);border:1px solid var(--line);border-radius:7px;padding:6px 8px;font-size:12.5px;display:none}.opt.redo.sel .nt{display:block}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#14171d;border-top:1px solid var(--line);padding:10px 20px;display:flex;gap:12px;align-items:center;z-index:6}
+.bar button{background:var(--acc);color:#1a1307;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px}
+.bar button.g{background:#2a2f3a;color:var(--tx)}
+#cnt{color:var(--mu)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:9}
+.modal.on{display:flex}.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;width:min(760px,92vw)}
+textarea{width:100%;height:50vh;background:#0f1115;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:10px;font:13px/1.5 ui-monospace,Menlo,monospace}
+.box .row{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+</style></head><body>
+<header>
+<h1>Narra · Prota 改编 15 部 · 角色音色试听 · 第三轮（12-16）</h1>
+<div class="lead"><b>第二轮已定的 20 项正在接测试环境。</b>这一页只放第二轮还要重出的 4 个中文角色：科尔文、哈康、托尔斯滕、布雷克。方向按你的备注：粗犷、厚、糙；布雷克另外要豪爽轻快，所以给的是外放的声，不是闷的。每栏第一个是「当前」，下面 4–5 个新候选，和前两轮都不重复，每个下面写了为什么挑它。</div>
+<div class="mu">这轮扩大了范围：① Seed 用的是 WaveSpeed 上 Narra 以前没用过的男声（BytePlus 音色库里的 godfather、deep-voice、hades、bruce 等，先各念一遍、再用两个能听音频的模型初筛粗糙度和口音，挑了最糙最厚的）；② Fish Drama 3 的参考音除了 zh_fish.json，也从各剧的 OmniVoice 角色库里找，并加了 [gruff]、[laughs] 这类表演标签（一句最多两个）。哈康、托尔斯滕、布雷克的 Seed 候选，人设提示词按你的备注加了「更粗、糙汉、深沉、豪爽轻快」，卡上写了改成什么；选中后接测试环境时会一起改。<br>
+用法和前两轮一样：点一条就是选它，还不满意点「都不好，重出」写想要什么；听完点「导出我的选择」复制贴回来。这一页的选择单独存，不会覆盖前两轮。撞声提示：<span class="cl hi" style="display:inline">红 = 本剧有别的角色现在就用这个声</span>，<span class="cl mid" style="display:inline">黄 = 别的剧主角在用</span>，<span class="cl lo" style="display:inline">灰 = 只有别剧配角在用 / 没人用过</span>。</div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<div class="bar"><button id="exp">导出我的选择</button><button class="g" id="rst">全部恢复「当前」</button><span id="cnt"></span></div>
+<div class="modal" id="mod"><div class="box"><div style="font-weight:600;margin-bottom:8px">我的选择（复制后贴回给我）</div><textarea id="out" readonly></textarea>
+<div class="row"><span id="cpok" class="mu" style="margin-right:auto"></span><button class="g" id="cls">关闭</button><button id="cpy">一键复制</button></div></div></div>
+<script>
+const D=[{"id": "hatchling", "zh": "破壳之日，诸国之惧", "en": "Born Small, Feared by Kingdoms", "roles": [{"who": "Corvin", "zh": "科尔文", "en": "Corvin Ashby", "role": "哈尔瓦德王国屠龙团的追踪手兼弩手，第一个在你蛋壳前停下手的人", "lead": true, "narr": false, "avatar": "https://storage.googleapis.com/narra-pv-media/v/hatchling/cast/Corvin.jpg", "src": "ep1", "fx": "", "text": {"en": ["Captain, there's a nest. The straw's fresh.", "Nothing. No claw marks, no scorch. [low] Somebody left this egg here on purpose."], "zh": ["队长，这儿有个窝。干草是新铺的。", "没有。没爪印，没焦痕。[low] 这颗蛋，是被单独留在这儿的。"]}, "c": {"zh": [{"k": 0, "name": "情绪男声 Mpho（emo 系列）", "model": "Seed", "desc": "低沉男声，情绪饱满，略带沙哑", "why": "", "cur": true, "clash": [{"lv": "mid", "t": "撞主角：《他听不见我的心跳》Soren（主角）、《今晚十点，谁选你》Kai（主角）"}, {"lv": "lo", "t": "另有 3 个别剧配角在用"}], "src": "a/hatchling/Corvin.zh.0.mp3", "dur": 9.0, "flag": false, "asr": ""}, {"k": 9, "name": "godfather", "model": "Seed", "desc": "预试听感：粗犷猎人，语气慵懒随意（粗 2 / 厚 3 / 豪爽 2，满分 5）", "why": "听感初筛评「粗犷猎人，语气慵懒随意」，低沉带点沙，往糙一点但不凶的方向", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/hatchling/Corvin.zh.9.mp3", "dur": 10.1, "flag": false, "asr": ""}, {"k": 10, "name": "silang", "model": "Seed", "desc": "预试听感：低沉稳重的中年男声（粗 2 / 厚 3 / 豪爽 2，满分 5）", "why": "低沉稳重、不播音腔，比前两轮的声更实在", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/hatchling/Corvin.zh.10.mp3", "dur": 10.5, "flag": false, "asr": ""}, {"k": 11, "name": "参考《替嫁》Pike", "model": "Fish Drama 3", "desc": "参考音取自 zh_fish.json：新娘点的赞美诗，《引我们渡水回家》。——从此与他…（听感：深沉稳重，庄重深情）", "why": "参考音深沉稳重、偏庄重，往「沉、厚」走", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自《替嫁》Pike"}], "src": "a/hatchling/Corvin.zh.11.mp3", "dur": 13.2, "flag": false, "asr": ""}, {"k": 12, "name": "参考《三真四假》Jasper [low]", "model": "Fish Drama 3", "desc": "参考音取自 OmniVoice 角色库：想听实话？下面可没有。天台。风大，人少，没人跟你…（听感：冷峻低沉，略带沙哑的青年音）", "why": "参考音冷峻低沉、略带沙哑，年龄贴 27 岁", "cur": false, "clash": [{"lv": "mid", "t": "参考音来自《三真四假》Jasper（主角）"}], "src": "a/hatchling/Corvin.zh.12.mp3", "dur": 12.0, "flag": false, "asr": ""}]}, "langs": ["zh"]}, {"who": "Hakon", "zh": "哈康", "en": "Hakon Torvald", "role": "屠龙团队长，替哈尔瓦德王国收龙蛋、清龙巢", "lead": false, "narr": false, "avatar": "https://storage.googleapis.com/narra-pv-media/v/hatchling/cast/Hakon.jpg", "src": "ep1", "fx": "", "text": {"en": ["Tracks stop here.", "Crown pays fifty gold for a whole egg. Cracked, half that.", "And the mother?"], "zh": ["脚印到这儿就断了。", "王国的悬赏，整颗蛋五十金冠。碎了，只给一半。", "母龙呢？"]}, "c": {"zh": [{"k": 0, "name": "青苍", "model": "Seed", "desc": "成熟男声，低沉厚重，有分量", "why": "", "cur": true, "clash": [{"lv": "mid", "t": "撞主角：《被魔王抢走了》Vorantheus（主角）"}, {"lv": "lo", "t": "另有 10 个别剧配角在用"}], "src": "a/hatchling/Hakon.zh.0.mp3", "dur": 8.2, "flag": false, "asr": ""}, {"k": 9, "name": "deep-voice", "model": "Seed", "desc": "预试听感：粗犷低沉的沧桑男声（粗 4 / 厚 4 / 豪爽 2，满分 5）", "why": "这批里最糙最厚的一个，听感初筛两个模型都评「粗犷低沉、沧桑」；人设提示词按你的要求改成「46 岁的男性猎龙队长，粗哑厚重的糙汉嗓，带颗粒感，粗声短句，爱说数字和价钱，命令不说第二遍。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/hatchling/Hakon.zh.9.mp3", "dur": 10.6, "flag": false, "asr": ""}, {"k": 10, "name": "father-christmas", "model": "Seed", "desc": "预试听感：低沉稳重，略带沙哑的男声（粗 3 / 厚 4 / 豪爽 2，满分 5）", "why": "低沉、略带沙哑，有中年人的分量；人设提示词按你的要求改成「46 岁的男性猎龙队长，粗哑厚重的糙汉嗓，带颗粒感，粗声短句，爱说数字和价钱，命令不说第二遍。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/hatchling/Hakon.zh.10.mp3", "dur": 9.7, "flag": false, "asr": ""}, {"k": 11, "name": "evil-guy-oxley", "model": "Seed", "desc": "预试听感：粗犷低沉的戏剧男声（粗 3 / 厚 4 / 豪爽 2，满分 5）", "why": "粗犷低沉、带戏剧感，适合爱讲价钱的老兵；人设提示词按你的要求改成「46 岁的男性猎龙队长，粗哑厚重的糙汉嗓，带颗粒感，粗声短句，爱说数字和价钱，命令不说第二遍。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/hatchling/Hakon.zh.11.mp3", "dur": 10.5, "flag": false, "asr": ""}, {"k": 12, "name": "参考《与狼为伍》Harland [gruff]", "model": "Fish Drama 3", "desc": "参考音取自 zh_fish.json：族规比你古老，马格努斯。交出她。三十年。我看着你…（听感：威严低沉的长者嗓音）", "why": "参考音是威严低沉的长者，加 [gruff] 往糙里演", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自《与狼为伍》Harland"}], "src": "a/hatchling/Hakon.zh.12.mp3", "dur": 10.7, "flag": false, "asr": ""}, {"k": 13, "name": "参考wingbound（还没上线的新剧）Daelan [gruff]", "model": "Fish Drama 3", "desc": "参考音取自 OmniVoice 角色库：下一个。卖风图的那个。抬头，马洛。让她看清你的脸…（听感：沉稳威严的命令口吻）", "why": "参考音是沉稳威严的命令口吻（「下一个。抬头。」），加 [gruff]", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自wingbound（还没上线的新剧）Daelan"}], "src": "a/hatchling/Hakon.zh.13.mp3", "dur": 6.9, "flag": false, "asr": ""}]}, "langs": ["zh"]}]}, {"id": "sixchosen", "zh": "召来七人，只选六人", "en": "Seven Summoned, Six Chosen", "roles": [{"who": "Torsten", "zh": "托尔斯滕", "en": "Torsten", "role": "冒险者公会的半兽人老手，铁牙先锋，可以招募的第一个同伴", "lead": false, "narr": false, "avatar": "https://storage.googleapis.com/narra-pv-media/v/sixchosen/cast/Torsten.jpg", "src": "quote", "fx": "", "text": {"en": ["Reputation's cheap. I only care if you step up."], "zh": ["名声不顶用。我只看你敢不敢往前站。"]}, "c": {"zh": [{"k": 0, "name": "情绪男声 Mpho（emo 系列）", "model": "Seed", "desc": "低沉男声，情绪饱满，略带沙哑", "why": "", "cur": true, "clash": [{"lv": "mid", "t": "撞主角：《他听不见我的心跳》Soren（主角）、《今晚十点，谁选你》Kai（主角）、《破壳之日，诸国之惧》Corvin（主角）"}, {"lv": "lo", "t": "另有 2 个别剧配角在用"}], "src": "a/sixchosen/Torsten.zh.0.mp3", "dur": 3.7, "flag": false, "asr": ""}, {"k": 9, "name": "hades", "model": "Seed", "desc": "预试听感：沉稳沙哑的中年男声带沧桑感（粗 3 / 厚 4 / 豪爽 2，满分 5）", "why": "沉稳沙哑、有沧桑感，音色深；人设提示词按你的要求改成「29 岁的半兽人男性，粗犷厚重、音色深沉，带颗粒感，话少，一句一个结论。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/sixchosen/Torsten.zh.9.mp3", "dur": 4.1, "flag": false, "asr": ""}, {"k": 10, "name": "cowboy-bob", "model": "Seed", "desc": "预试听感：成熟低沉的冒险者嗓音（粗 3 / 厚 4 / 豪爽 2，满分 5）", "why": "成熟低沉、粗犷，像常年在外跑的冒险者；人设提示词按你的要求改成「29 岁的半兽人男性，粗犷厚重、音色深沉，带颗粒感，话少，一句一个结论。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/sixchosen/Torsten.zh.10.mp3", "dur": 3.7, "flag": false, "asr": ""}, {"k": 11, "name": "参考《午夜前别摘面具》Victor [gruff]", "model": "Fish Drama 3", "desc": "参考音取自 zh_fish.json：我们家族，会重建被一个人毁掉的信任。不如跟大家讲…（听感：沉稳威严，略带压迫感）", "why": "参考音低沉威严、有压迫感，加 [gruff]", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自《午夜前别摘面具》Victor"}], "src": "a/sixchosen/Torsten.zh.11.mp3", "dur": 4.6, "flag": false, "asr": ""}, {"k": 12, "name": "参考nextdoor（还没上线的新剧）August [gruff]", "model": "Fish Drama 3", "desc": "参考音取自 OmniVoice 角色库：你看见了。你什么都没看见。回家去。我说，回家去。…（听感：低沉威严，威胁感强的命令语气）", "why": "参考音低沉、带威胁的命令语气（「回家去。」），加 [gruff]", "cur": false, "clash": [{"lv": "mid", "t": "参考音来自nextdoor（还没上线的新剧）August（主角）"}], "src": "a/sixchosen/Torsten.zh.12.mp3", "dur": 5.0, "flag": false, "asr": ""}]}, "langs": ["zh"]}]}, {"id": "darkon", "zh": "达肯：第十三道门", "en": "Darkon · Gates of the Thirteenth", "roles": [{"who": "Breck", "zh": "布雷克", "en": "Breck", "role": "第十三期应征者，粗鲁、自负，街头混出来的", "lead": false, "narr": false, "avatar": "https://storage.googleapis.com/narra-pv-media/v/darkon/cast/Breck.jpg", "src": "ep1", "fx": "", "text": {"en": ["Move. You're done registering, so get out of the way. If the dragons are hungry, they can start with you.", "Too slow. If you're going to cry, do it at home."], "zh": ["让开。登记完了就别挡道，碍事。龙要吃也先吃你们这种。", "慢死了。要哭回家哭。"]}, "c": {"zh": [{"k": 0, "name": "情绪男声 Mpho（emo 系列）", "model": "Seed", "desc": "低沉男声，情绪饱满，略带沙哑", "why": "", "cur": true, "clash": [{"lv": "mid", "t": "撞主角：《他听不见我的心跳》Soren（主角）、《今晚十点，谁选你》Kai（主角）、《破壳之日，诸国之惧》Corvin（主角）"}, {"lv": "lo", "t": "另有 2 个别剧配角在用"}], "src": "a/darkon/Breck.zh.0.mp3", "dur": 8.2, "flag": false, "asr": ""}, {"k": 9, "name": "bruce", "model": "Seed", "desc": "预试听感：粗犷豪横的青年男声（粗 3 / 厚 3 / 豪爽 4，满分 5）", "why": "听感初筛评「粗犷豪横的青年男声」，粗但不闷；人设提示词按你的要求改成「25 岁的男性，粗犷豪爽的大嗓门，说话冲、轻快利落，带点痞气的笑，损人也是笑着损。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/darkon/Breck.zh.9.mp3", "dur": 7.8, "flag": false, "asr": ""}, {"k": 10, "name": "sunwukong", "model": "Seed", "desc": "预试听感：年轻急躁，粗鲁外放的少年音（粗 3 / 厚 2 / 豪爽 5，满分 5）", "why": "这批里最外放、最豪爽的一个（可能偏戏剧化）；人设提示词按你的要求改成「25 岁的男性，粗犷豪爽的大嗓门，说话冲、轻快利落，带点痞气的笑，损人也是笑着损。」", "cur": false, "clash": [{"lv": "lo", "t": "Narra 以前没用过这个声（WaveSpeed Seed 3.0 音色库里新找的）"}], "src": "a/darkon/Breck.zh.10.mp3", "dur": 10.1, "flag": false, "asr": ""}, {"k": 11, "name": "参考《订婚夜，他闻到了我》Elder [gruff][laughs]", "model": "Fish Drama 3", "desc": "参考音取自 zh_fish.json：敬我们的头狼，和他的未婚妻！头狼的婚约，不是你一…（听感：豪爽有力的青年男声）", "why": "参考音是祝酒的豪爽大嗓门（「敬我们的头狼！」），加 [gruff][laughs]", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自《订婚夜，他闻到了我》Elder"}], "src": "a/darkon/Breck.zh.11.mp3", "dur": 13.3, "flag": false, "asr": ""}, {"k": 12, "name": "参考richsystem（还没上线的新剧）Chase [gruff]", "model": "Fish Drama 3", "desc": "参考音取自 OmniVoice 角色库：停好它，泊车的。刮一道，你赔。等等，这就是你前任…（听感：年轻男声，轻松调侃）", "why": "参考音年轻、轻松带调侃，加 [gruff] 让它更糙", "cur": false, "clash": [{"lv": "lo", "t": "参考音来自richsystem（还没上线的新剧）Chase"}], "src": "a/darkon/Breck.zh.12.mp3", "dur": 8.8, "flag": false, "asr": ""}]}, "langs": ["zh"]}]}];const KEY='narra-voices-1216-r3';
+const LS={get(){try{return localStorage.getItem(KEY)}catch(_){return null}},set(v){try{localStorage.setItem(KEY,v)}catch(_){}},del(){try{localStorage.removeItem(KEY)}catch(_){}}};
+let SEL=JSON.parse(LS.get()||'{}');
+const $=s=>document.querySelector(s);
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function rid(s,r){return s.id+'|'+r.who}
+function sel(s,r,lang){const v=(SEL[rid(s,r)]||{})[lang];return v==null?0:v}
+function render(){
+  $('#nav').innerHTML=D.map(s=>`<a href="#${s.id}">${e(s.zh)}</a>`).join('');
+  $('#main').innerHTML=D.map(s=>`<section id="${s.id}"><h2>${e(s.zh)}<small>${e(s.en)} · ${s.roles.length} 个角色</small></h2><div class="grid">${s.roles.map(r=>card(s,r)).join('')}</div></section>`).join('');
+  document.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',ev=>{
+    if(ev.target.tagName==='AUDIO')return;
+    if(ev.target.classList.contains('nt')&&o.classList.contains('sel'))return;
+    const [sid,who,lang,k]=o.dataset.k.split('|');const id=sid+'|'+who;SEL[id]=SEL[id]||{};SEL[id][lang]=+k;
+    LS.set(JSON.stringify(SEL));
+    o.parentNode.querySelectorAll('.opt').forEach(x=>{x.classList.toggle('sel',x===o);x.querySelector('input').checked=(x===o)});
+    mark(o.closest('.card'));count();
+  }));
+  document.querySelectorAll('.nt').forEach(t=>t.addEventListener('input',()=>{const [sid,who,lang]=t.closest('.opt').dataset.k.split('|');const id=sid+'|'+who;SEL[id]=SEL[id]||{};SEL[id][lang+'N']=t.value.trim();LS.set(JSON.stringify(SEL));}));
+  document.querySelectorAll('.card').forEach(mark);count();
+  document.addEventListener('play',ev=>{document.querySelectorAll('audio').forEach(a=>{if(a!==ev.target)a.pause()})},true);
+}
+function card(s,r){
+  const av=r.avatar?`<img class="av" loading="lazy" src="${e(r.avatar)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'av ph',textContent:'无头像'}))">`:`<div class="av ph">${r.narr?'旁白':'无头像'}</div>`;
+  const tags=(r.lead?'<span class="tag l">主角</span>':'')+(r.fx?`<span class="tag">${e(r.fx)}</span>`:'')+(r.src==='quote'?'<span class="tag">第 1 集没台词 · 用角色语录</span>':'');
+  const line=`<div class="line"><div><i>中</i> ${e(r.text.zh.join(' ／ '))}</div><div><i>英</i> ${e(r.text.en.join(' / '))}</div></div>`;
+  const col=(lang,title)=>`<div class="col"><h4>${title}</h4>${(r.c[lang]||[]).map(c=>opt(s,r,lang,c)).join('')}${redo(s,r,lang)}</div>`;
+  return `<div class="card" data-id="${e(rid(s,r))}"><div class="top">${av}<div><div class="nm">${e(r.zh)}<small>${e(r.en)}</small>${tags}</div><div class="role">${e(r.role)}</div></div></div>${line}<div class="cols">${r.langs.includes('zh')?col('zh','中文（Seed TTS / Fish Drama 3）'):''}${r.langs.includes('en')?col('en','英文（ElevenLabs eleven-v4）'):''}</div></div>`;
+}
+function opt(s,r,lang,c){
+  const on=sel(s,r,lang)===c.k;
+  const cl=(c.clash||[]).map(x=>`<div class="cl ${x.lv}">${e(x.t)}</div>`).join('');
+  const fl=c.flag?`<div class="fl">转写核对有出入（听一下）：${e(c.asr)}</div>`:'';
+  return `<div class="opt${on?' sel':''}" data-k="${e(s.id+'|'+r.who+'|'+lang+'|'+c.k)}"><div class="h"><input type="radio" ${on?'checked':''}><span class="md ${c.model==='Fish Drama 3'?'fish':''}">${e(c.model)}</span><span class="vn">${e(c.name)}</span>${c.cur?'<span class="cur">当前</span>':''}</div><div class="d">${e(c.desc)}${c.dur?` · ${c.dur} 秒`:''}</div>${c.why?`<div class="why">为什么挑：${e(c.why)}</div>`:''}<audio controls preload="none" src="${e(c.src)}"></audio>${cl}${fl}</div>`;
+}
+function redo(s,r,lang){const on=sel(s,r,lang)===-1;const nt=(SEL[rid(s,r)]||{})[lang+'N']||'';
+  return `<div class="opt redo${on?' sel':''}" data-k="${e(s.id+'|'+r.who+'|'+lang+'|-1')}"><div class="h"><input type="radio" ${on?'checked':''}><span class="vn">都不好，重出</span></div><div class="d">上面几个都不合适就点这里，我按备注再找几个新声给你试。</div><input class="nt" type="text" placeholder="想要什么样的声音（可不填，比如：更低沉、年纪大一点、别太甜）" value="${e(nt)}"></div>`;
+}
+function mark(el){const id=el.dataset.id;const v=SEL[id]||{};el.classList.toggle('changed',!!(v.zh||v.en))}
+function changes(){
+  const out=[];let nz=0,ne=0,nr=0;
+  D.forEach(s=>s.roles.forEach(r=>{const v=SEL[rid(s,r)]||{};const z=v.zh||0,n=v.en||0;if(!z&&!n)return;
+    const nm=(L,k)=>{const c=L.find(c=>c.k===k)||{};return (c.model?c.model+' · ':'')+(c.name||'')+(c.model==='Fish Drama 3'&&c.desc?'（'+c.desc+'）':'')};const RD=lang=>{const t=v[lang+'N'];return '都不好，重出'+(t?'（想要：'+t+'）':'（没写要求）')};const name=k=>k===-1?RD('zh'):nm(r.c.zh,k), nameE=k=>k===-1?RD('en'):nm(r.c.en,k);
+    if(z)nz++;if(n)ne++;if(z===-1)nr++;if(n===-1)nr++;
+    out.push(`${s.zh}（${s.id}）/ ${r.zh}（${r.who}）/ 中文：${z===-1?name(-1):z?name(0)+' → '+name(z):'不变'} / 英文：${n===-1?nameE(-1):n?nameE(0)+' → '+nameE(n):'不变'}`)}));
+  return {out,nz,ne,nr};
+}
+function count(){const c=changes();$('#cnt').textContent=c.out.length?`已改 ${c.out.length} 个角色（中文 ${c.nz} 处、英文 ${c.ne} 处${c.nr?'，其中 '+c.nr+' 处要重出':''}）`:'还没改，全部是当前声'}
+$('#exp').onclick=()=>{const c=changes();const head=`Narra Prota 15 部角色音色选择 · 第三轮（voices-1216-r3）\n共改 ${c.out.length} 个角色：中文 ${c.nz} 处、英文 ${c.ne} 处${c.nr?'（其中 '+c.nr+' 处都不好、要重出）':''}；没列的保持当前声（这一页只含上一轮要重出的角色）。\n`;
+  $('#out').value=head+(c.out.length?'\n'+c.out.map((x,i)=>(i+1)+'. '+x).join('\n'):'\n（没有改动，全部保持当前）');$('#mod').classList.add('on');$('#cpok').textContent=''};
+$('#cls').onclick=()=>$('#mod').classList.remove('on');
+$('#cpy').onclick=async()=>{const t=$('#out');try{await navigator.clipboard.writeText(t.value)}catch(_){t.select();document.execCommand('copy')}$('#cpok').textContent='已复制'};
+$('#rst').onclick=()=>{if(confirm('把所有角色都恢复成「当前」？')){SEL={};LS.del();render()}};
+render();
+</script></body></html>
